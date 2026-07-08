@@ -82,3 +82,8 @@ Traffic/
         ├── regression.py            # Linear Regression script
         └── saved/                   # Saved training weights (.pkl)
 ```
+<img width="846" height="428" alt="image" src="https://github.com/user-attachments/assets/9e836e8b-91e2-417f-a7cc-4672f3e29f4c" />
+
+<img width="845" height="424" alt="image" src="https://github.com/user-attachments/assets/ee26218c-fe9c-4005-ab31-13b1e6672b3a" />
+
+<img width="846" height="426" alt="image" src="https://github.com/user-attachments/assets/2de67022-9270-4dcc-bf5c-98d33491166c" />
