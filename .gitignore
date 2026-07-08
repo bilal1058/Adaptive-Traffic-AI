@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.idea/
+.vscode/
+
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated during simulation runs.
+ATT_Code/models/saved/*.pkl
+ATT_Code/UI_LAYOUT_GUIDE.md
+ATT_Code/CHANGELOG.md
